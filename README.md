@@ -206,6 +206,7 @@ npm start
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/yourxharsh19/PPO-preparation/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/yourxharsh19/PPO-preparation/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/yourxharsh19/PPO-preparation/tree/master/3731-find-missing-elements) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/yourxharsh19/PPO-preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -340,6 +341,7 @@ npm start
 | [3876-construct-uniform-parity-array-ii](https://github.com/yourxharsh19/PPO-preparation/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/yourxharsh19/PPO-preparation/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yourxharsh19/PPO-preparation/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/yourxharsh19/PPO-preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Trie
 |  |
 | ------- |
@@ -550,6 +552,7 @@ npm start
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/yourxharsh19/PPO-preparation/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/yourxharsh19/PPO-preparation/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/yourxharsh19/PPO-preparation/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/yourxharsh19/PPO-preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -578,6 +581,7 @@ npm start
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/yourxharsh19/PPO-preparation/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yourxharsh19/PPO-preparation/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/yourxharsh19/PPO-preparation/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/yourxharsh19/PPO-preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Bucket Sort
 |  |
 | ------- |
