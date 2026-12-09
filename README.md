@@ -309,6 +309,7 @@ npm start
 | [2089-find-target-indices-after-sorting-array](https://github.com/yourxharsh19/PPO-preparation/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/yourxharsh19/PPO-preparation/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/yourxharsh19/PPO-preparation/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2256-minimum-average-difference](https://github.com/yourxharsh19/PPO-preparation/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/yourxharsh19/PPO-preparation/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2301-match-substring-after-replacement](https://github.com/yourxharsh19/PPO-preparation/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yourxharsh19/PPO-preparation/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -578,6 +579,7 @@ npm start
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/yourxharsh19/PPO-preparation/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yourxharsh19/PPO-preparation/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/yourxharsh19/PPO-preparation/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/yourxharsh19/PPO-preparation/tree/master/2256-minimum-average-difference) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
