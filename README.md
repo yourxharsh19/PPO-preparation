@@ -335,6 +335,7 @@ npm start
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/yourxharsh19/PPO-preparation/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/yourxharsh19/PPO-preparation/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/yourxharsh19/PPO-preparation/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yourxharsh19/PPO-preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/yourxharsh19/PPO-preparation/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/yourxharsh19/PPO-preparation/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/yourxharsh19/PPO-preparation/tree/master/3524-find-x-value-of-array-i) |
@@ -487,6 +488,7 @@ npm start
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/yourxharsh19/PPO-preparation/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/yourxharsh19/PPO-preparation/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/yourxharsh19/PPO-preparation/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yourxharsh19/PPO-preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/yourxharsh19/PPO-preparation/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/yourxharsh19/PPO-preparation/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/yourxharsh19/PPO-preparation/tree/master/3665-twisted-mirror-path-count) |
@@ -588,6 +590,7 @@ npm start
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yourxharsh19/PPO-preparation/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/yourxharsh19/PPO-preparation/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/yourxharsh19/PPO-preparation/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yourxharsh19/PPO-preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -941,4 +944,8 @@ npm start
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/yourxharsh19/PPO-preparation/tree/master/1201-ugly-number-iii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yourxharsh19/PPO-preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
