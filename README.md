@@ -367,6 +367,7 @@ npm start
 | [0007-reverse-integer](https://github.com/yourxharsh19/PPO-preparation/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/yourxharsh19/PPO-preparation/tree/master/0048-rotate-image) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yourxharsh19/PPO-preparation/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/yourxharsh19/PPO-preparation/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/yourxharsh19/PPO-preparation/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/yourxharsh19/PPO-preparation/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/yourxharsh19/PPO-preparation/tree/master/0628-maximum-product-of-three-numbers) |
@@ -948,4 +949,8 @@ npm start
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yourxharsh19/PPO-preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yourxharsh19/PPO-preparation/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
